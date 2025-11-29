@@ -1,0 +1,19 @@
+{
+    "name": "survos/meili-pack",
+    "type": "symfony-pack",
+    "license": "MIT",
+    "description": "Survos bundle collection for Meilisearch-powered Symfony applications",
+    "keywords": ["symfony", "meilisearch", "search", "pack"],
+    "require": {
+        "php": ">=8.4",
+        "survos/meili-bundle": "^2.0",
+        "survos/ez-bundle": "^2.0",
+        "survos/import-bundle": "^2.0",
+        "survos/jsonl-bundle": "^2.0",
+        "meilisearch/meilisearch-php": "dev-main",
+        "liquid/liquid": "^1.4"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
